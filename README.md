@@ -91,13 +91,11 @@ The product vision extends beyond cycle tracking to pregnancy, fertility, breast
 
 ![Maternal journey dashboard](docs/screenshots/maternal-journey.png)
 
-![Fertility and breast-awareness interface](docs/screenshots/preventive-health.png)
-
 ### 5. Create a clinician-connected pathway
 
-The clinician portal demonstrates appointment review and incoming patient connection requests, helping move from private reflection to a better-prepared professional conversation.
+The specialist directory helps users discover highly rated regional experts and request a private consultation, creating a clearer pathway from private reflection to professional care.
 
-![HerSignal clinician portal](docs/screenshots/clinician-portal.png)
+![HerSignal directory of top-rated specialists in the Middle East](docs/screenshots/specialist-directory.png)
 
 ## Product principles
 
@@ -153,7 +151,7 @@ HerSignal is designed to contribute to:
 |---|---|---|---|
 | **Doha** | Clinical Product & Team Lead; Clinical Pharmacist | — | — |
 | **Michael Agyei Yeboah** | Full-Stack MVP Lead | Kwame Nkrumah University of Science and Technology | [qwesimike9@gmail.com](mailto:qwesimike9@gmail.com) |
-| **Xi Jin** | AI & Signal Processing Lead | Imperial College London | [xj425@ic.ac.uk](mailto:xj425@ic.ac.uk) |
+| **Xi Jin** | Product Designer & MVP Developer Lead | Imperial College London | [xj425@ic.ac.uk](mailto:xj425@ic.ac.uk) |
 | **Shuyi Zou** | Research & Clinical Evidence Lead | Imperial College London | [ZoeyZou666888@gmail.com](mailto:ZoeyZou666888@gmail.com) |
 | **Nour** | Product Design & Documentation Lead | Imperial College London | [nourkrizkallah@gmail.com](mailto:nourkrizkallah@gmail.com) |
 | **Lisa** | Pitch & Communications Lead | Kwame Nkrumah University of Science and Technology | [lisatimbilla8@gmail.com](mailto:lisatimbilla8@gmail.com) |
