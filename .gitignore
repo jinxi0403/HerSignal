@@ -1,0 +1,31 @@
+# Codex and local working files
+/.codex_tmp/
+/tmp/
+
+# Unorganised source assets retained locally
+/*.png
+/*.zip
+/*.md
+
+# Keep repository documentation at the root
+!/README.md
+!/CONTRIBUTING.md
+!/SECURITY.md
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.tmp
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
