@@ -12,7 +12,7 @@ Global Challenge Lab 2026 · Health & Technology · Team NextDose
 
 </div>
 
-![HerSignal landing page](docs/screenshots/landing-page.png)
+![HerSignal dashboard with Signal River and Ahed AI guidance](docs/screenshots/dashboard-overview.png)
 
 ## Product demo
 
@@ -151,7 +151,7 @@ HerSignal is designed to contribute to:
 |---|---|---|---|
 | **Doha** | Clinical Product & Team Lead; Clinical Pharmacist | — | — |
 | **Michael Agyei Yeboah** | Full-Stack MVP Lead | Kwame Nkrumah University of Science and Technology | [qwesimike9@gmail.com](mailto:qwesimike9@gmail.com) |
-| **Xi Jin** | Product Designer & MVP Developer Lead | Imperial College London | [xj425@ic.ac.uk](mailto:xj425@ic.ac.uk) |
+| **Xi Jin** | Product Design & MVP Lead | Imperial College London | [xj425@ic.ac.uk](mailto:xj425@ic.ac.uk) |
 | **Shuyi Zou** | Research & Clinical Evidence Lead | Imperial College London | [ZoeyZou666888@gmail.com](mailto:ZoeyZou666888@gmail.com) |
 | **Nour** | Product Design & Documentation Lead | Imperial College London | [nourkrizkallah@gmail.com](mailto:nourkrizkallah@gmail.com) |
 | **Lisa** | Pitch & Communications Lead | Kwame Nkrumah University of Science and Technology | [lisatimbilla8@gmail.com](mailto:lisatimbilla8@gmail.com) |
